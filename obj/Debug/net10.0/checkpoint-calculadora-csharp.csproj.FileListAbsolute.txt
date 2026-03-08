@@ -1,0 +1,14 @@
+C:\checkpoint-calculadora-csharp\bin\Debug\net10.0\checkpoint-calculadora-csharp.exe
+C:\checkpoint-calculadora-csharp\bin\Debug\net10.0\checkpoint-calculadora-csharp.deps.json
+C:\checkpoint-calculadora-csharp\bin\Debug\net10.0\checkpoint-calculadora-csharp.runtimeconfig.json
+C:\checkpoint-calculadora-csharp\bin\Debug\net10.0\checkpoint-calculadora-csharp.dll
+C:\checkpoint-calculadora-csharp\bin\Debug\net10.0\checkpoint-calculadora-csharp.pdb
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\checkpoint-calculadora-csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\checkpoint-calculadora-csharp.AssemblyInfoInputs.cache
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\checkpoint-calculadora-csharp.AssemblyInfo.cs
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\checkpoint-calculadora-csharp.csproj.CoreCompileInputs.cache
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\checkpoint-calculadora-csharp.dll
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\refint\checkpoint-calculadora-csharp.dll
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\checkpoint-calculadora-csharp.pdb
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\checkpoint-calculadora-csharp.genruntimeconfig.cache
+C:\checkpoint-calculadora-csharp\obj\Debug\net10.0\ref\checkpoint-calculadora-csharp.dll
