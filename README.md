@@ -8,7 +8,10 @@ O objetivo do projeto é criar uma calculadora em aplicação **Console**, permi
 
 # Integrantes
 
-- Lorenzzo Vendruscolo Dias
+Lorenzzo Vendruscolo Dias - RM558305
+Gabriel Martins Vannucci - RM556883
+Miguel Marques Lourenço - RM555426
+Pedro Henrique Ferronato - RM554757
 
 ---
 
